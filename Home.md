@@ -1,3 +1,7 @@
-Welcome to the NetWorthDashboard wiki!
+### Welcome to the NetWorth wiki!
 
-Work in Progress
+This is Wiki is Work in Progress
+
+Contents:
+
+* [User-Story-Mapping](https://github.com/team-mhered/dummy-project/wiki/User-Story-Mapping)
