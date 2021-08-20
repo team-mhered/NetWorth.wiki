@@ -6,3 +6,6 @@ Proposed roadmap of releases of minimum viable products:
 
 See [User Story Mapping](https://github.com/team-mhered/dummy-project/wiki/User-Story-Mapping) page for details.
 
+
+-----
+ [Home](https://github.com/team-mhered/dummy-project/wiki)
