@@ -3,6 +3,8 @@ MVP uses the following external libraries and services:
 * [uuid](https://docs.python.org/3/library/uuid.html): is used for unique identification of items
 * [invoke](http://www.pyinvoke.org/): is used as task runner
 * [forex-python](https://pypi.org/project/forex-python/): a library to retrieve real-time and historical exchange rates for currencies and Bitcoin
+* [pyinquirer](https://pypi.org/project/PyInquirer/): to build a minimal text-based user interface
+* [tkinter](https://docs.python.org/3/library/tkinter.html): for minimal graphical UI file dialogs
 
 Other dependencies under consideration:
 * [etcd](https://etcd.io/) or [remoteconfig](https://pypi.org/project/remoteconfig/): for remote configuration
